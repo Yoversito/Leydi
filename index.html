@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cumpleaños de Leydi</title>
+  <meta name="description" content="" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-home">
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+  <div id="sparkles" class="sparkles" aria-hidden="true"></div>
+  <div class="party-balloons" aria-hidden="true">
+    <span class="balloon b1"></span>
+    <span class="balloon b2"></span>
+    <span class="balloon b3"></span>
+    <span class="balloon b4"></span>
+  </div>
+
+  <main class="app-shell single-page">
+    <section id="hero" class="panel hero" aria-labelledby="hero-title">
+      <h1 id="hero-title" class="title">¡Feliz cumpleaños!</h1>
+      <p class="subtitle">Hoy <span id="visible-date">1 de marzo</span> es tu día ✨</p>
+
+      <div class="hero-actions">
+        <button id="open-surprise" class="btn btn-primary" aria-label="Abrir sorpresa y ver carta">
+          Abrir sorpresa
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <!-- Edita los textos en config.js -->
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

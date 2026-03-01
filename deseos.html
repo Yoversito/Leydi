@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deseos para mi hermana</title>
+  <meta name="description" content="Frasco de deseos de cumpleaños para mi hermana" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body class="page-wishes">
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+  <div id="sparkles" class="sparkles" aria-hidden="true"></div>
+  <div class="party-balloons" aria-hidden="true">
+    <span class="balloon b1"></span>
+    <span class="balloon b2"></span>
+    <span class="balloon b3"></span>
+    <span class="balloon b4"></span>
+  </div>
+
+  <main class="app-shell single-page">
+    <section id="jar" class="panel" aria-labelledby="jar-title">
+      <h2 id="jar-title">Deseos para Leydi</h2>
+      <p class="hint">Cada toque es un deseo escrito con amor ✨</p>
+
+      <div class="jar-wrap">
+        <div class="jar-neck"></div>
+        <div class="jar-body" aria-label="Frasco de deseos">
+          <div id="jar-content" class="jar-content"></div>
+          <div class="jar-shine"></div>
+        </div>
+      </div>
+
+      <div class="jar-controls">
+        <button id="add-wish" class="wish-fab" aria-label="Agregar deseo para Leydi" title="Agregar deseo">
+          <span aria-hidden="true">💖</span>
+          <span class="sr-only">Agregar deseo</span>
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="config.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
